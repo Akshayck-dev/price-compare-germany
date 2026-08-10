@@ -1,0 +1,48 @@
+{
+  "Navigation": {
+    "home": "Startseite",
+    "compare": "Vergleichen",
+    "about": "Über uns",
+    "contact": "Kontakt",
+    "privacy": "Datenschutz",
+    "impressum": "Impressum"
+  },
+  "Hero": {
+    "title": "Energie & Internet vergleichen",
+    "subtitle": "Finden Sie die besten Tarife für Strom, Gas und Internet in Ihrer Region. Transparent, schnell und kostenlos.",
+    "cta": "Jetzt vergleichen"
+  },
+  "CompareWidget": {
+    "title": "Tarif vergleichen",
+    "service_electricity": "Strom",
+    "service_gas": "Gas",
+    "service_internet": "Internet",
+    "plz_placeholder": "Postleitzahl (PLZ)",
+    "consumption_placeholder": "Jahresverbrauch (kWh)",
+    "speed_placeholder": "Geschwindigkeit (Mbit/s)",
+    "submit": "Tarife anzeigen"
+  },
+  "Results": {
+    "title": "Verfügbare Tarife",
+    "filters": "Filter",
+    "sort_price_asc": "Preis aufsteigend",
+    "sort_price_desc": "Preis absteigend",
+    "sort_rating": "Bewertung",
+    "monthly_price": "monatlich",
+    "yearly_price": "jährlich",
+    "price_per_kwh": "Arbeitspreis",
+    "bonus": "Bonus",
+    "duration": "Vertragslaufzeit",
+    "price_guarantee": "Preisgarantie",
+    "view_details": "Details ansehen"
+  },
+  "Provider": {
+    "rating": "Bewertung",
+    "tariff_details": "Tarifdetails",
+    "benefits": "Vorteile",
+    "price_breakdown": "Preisübersicht",
+    "company_info": "Unternehmensinfo",
+    "related": "Ähnliche Anbieter",
+    "faq": "Häufige Fragen"
+  }
+}

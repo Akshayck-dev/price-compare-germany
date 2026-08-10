@@ -1,0 +1,48 @@
+{
+  "Navigation": {
+    "home": "الرئيسية",
+    "compare": "مقارنة",
+    "about": "من نحن",
+    "contact": "اتصل بنا",
+    "privacy": "سياسة الخصوصية",
+    "impressum": "بصمة"
+  },
+  "Hero": {
+    "title": "مقارنة الطاقة والإنترنت",
+    "subtitle": "ابحث عن أفضل الأسعار للكهرباء والغاز والإنترنت في منطقتك. شفاف، سريع، ومجاني.",
+    "cta": "قارن الآن"
+  },
+  "CompareWidget": {
+    "title": "مقارنة الأسعار",
+    "service_electricity": "كهرباء",
+    "service_gas": "غاز",
+    "service_internet": "إنترنت",
+    "plz_placeholder": "الرمز البريدي (PLZ)",
+    "consumption_placeholder": "الاستهلاك السنوي (كيلوواط/ساعة)",
+    "speed_placeholder": "السرعة (ميجابت/ثانية)",
+    "submit": "عرض الأسعار"
+  },
+  "Results": {
+    "title": "الأسعار المتاحة",
+    "filters": "عوامل التصفية",
+    "sort_price_asc": "السعر تصاعدي",
+    "sort_price_desc": "السعر تنازلي",
+    "sort_rating": "التقييم",
+    "monthly_price": "شهريا",
+    "yearly_price": "سنويا",
+    "price_per_kwh": "السعر لكل كيلوواط",
+    "bonus": "مكافأة",
+    "duration": "مدة العقد",
+    "price_guarantee": "ضمان السعر",
+    "view_details": "عرض التفاصيل"
+  },
+  "Provider": {
+    "rating": "التقييم",
+    "tariff_details": "تفاصيل السعر",
+    "benefits": "الفوائد",
+    "price_breakdown": "تفاصيل السعر",
+    "company_info": "معلومات الشركة",
+    "related": "مزودون مشابهون",
+    "faq": "أسئلة شائعة"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "Navigation": {
+    "home": "Home",
+    "compare": "Compare",
+    "about": "About Us",
+    "contact": "Contact",
+    "privacy": "Privacy Policy",
+    "impressum": "Imprint"
+  },
+  "Hero": {
+    "title": "Compare Energy & Internet",
+    "subtitle": "Find the best tariffs for electricity, gas, and internet in your region. Transparent, fast, and free.",
+    "cta": "Compare Now"
+  },
+  "CompareWidget": {
+    "title": "Compare Tariffs",
+    "service_electricity": "Electricity",
+    "service_gas": "Gas",
+    "service_internet": "Internet",
+    "plz_placeholder": "Postal Code (PLZ)",
+    "consumption_placeholder": "Annual Consumption (kWh)",
+    "speed_placeholder": "Speed (Mbit/s)",
+    "submit": "Show Tariffs"
+  },
+  "Results": {
+    "title": "Available Tariffs",
+    "filters": "Filters",
+    "sort_price_asc": "Price Ascending",
+    "sort_price_desc": "Price Descending",
+    "sort_rating": "Rating",
+    "monthly_price": "Monthly",
+    "yearly_price": "Yearly",
+    "price_per_kwh": "Price per kWh",
+    "bonus": "Bonus",
+    "duration": "Contract Duration",
+    "price_guarantee": "Price Guarantee",
+    "view_details": "View Details"
+  },
+  "Provider": {
+    "rating": "Rating",
+    "tariff_details": "Tariff Details",
+    "benefits": "Benefits",
+    "price_breakdown": "Price Breakdown",
+    "company_info": "Company Info",
+    "related": "Similar Providers",
+    "faq": "FAQ"
+  }
+}

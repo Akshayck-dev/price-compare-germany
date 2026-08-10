@@ -1,0 +1,48 @@
+{
+  "Navigation": {
+    "home": "Ana Sayfa",
+    "compare": "Karşılaştır",
+    "about": "Hakkımızda",
+    "contact": "İletişim",
+    "privacy": "Gizlilik Politikası",
+    "impressum": "Künye"
+  },
+  "Hero": {
+    "title": "Enerji ve İnterneti Karşılaştırın",
+    "subtitle": "Bölgenizdeki elektrik, gaz ve internet için en iyi tarifeleri bulun. Şeffaf, hızlı ve ücretsiz.",
+    "cta": "Hemen Karşılaştır"
+  },
+  "CompareWidget": {
+    "title": "Tarife Karşılaştır",
+    "service_electricity": "Elektrik",
+    "service_gas": "Gaz",
+    "service_internet": "İnternet",
+    "plz_placeholder": "Posta Kodu (PLZ)",
+    "consumption_placeholder": "Yıllık Tüketim (kWh)",
+    "speed_placeholder": "Hız (Mbit/s)",
+    "submit": "Tarifeleri Göster"
+  },
+  "Results": {
+    "title": "Mevcut Tarifeler",
+    "filters": "Filtreler",
+    "sort_price_asc": "Fiyat Artan",
+    "sort_price_desc": "Fiyat Azalan",
+    "sort_rating": "Değerlendirme",
+    "monthly_price": "Aylık",
+    "yearly_price": "Yıllık",
+    "price_per_kwh": "kWh Başına Fiyat",
+    "bonus": "Bonus",
+    "duration": "Sözleşme Süresi",
+    "price_guarantee": "Fiyat Garantisi",
+    "view_details": "Detayları Gör"
+  },
+  "Provider": {
+    "rating": "Değerlendirme",
+    "tariff_details": "Tarife Detayları",
+    "benefits": "Avantajlar",
+    "price_breakdown": "Fiyat Dağılımı",
+    "company_info": "Şirket Bilgisi",
+    "related": "Benzer Sağlayıcılar",
+    "faq": "SSS"
+  }
+}
