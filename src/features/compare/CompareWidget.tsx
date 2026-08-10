@@ -1,5 +1,7 @@
 "use client";
 
+import React from 'react';
+
 import { useTranslations } from 'next-intl';
 import { useRouter } from '@/i18n/routing';
 import { useForm } from 'react-hook-form';
@@ -8,6 +10,11 @@ import * as z from 'zod';
 import { Zap, Flame, Wifi, MapPin, BarChart3, Gauge, Search, ArrowRight } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { motion, AnimatePresence } from 'framer-motion';
+import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
+import { Command, CommandEmpty, CommandGroup, CommandInput, CommandItem, CommandList } from '@/components/ui/command';
+import plzData from '@/data/plz.json';
+
+const plzList = plzData as string[];
 
 const compareSchema = z.object({
   service: z.enum(['electricity', 'gas', 'internet']),
@@ -61,6 +68,14 @@ export function CompareWidget() {
       speed: '',
     },
   });
+
+  const [plzOpen, setPlzOpen] = React.useState(false);
+  const [plzSearch, setPlzSearch] = React.useState("");
+
+  const filteredPlzList = React.useMemo(() => {
+    if (!plzSearch) return plzList.slice(0, 50);
+    return plzList.filter((p) => p.includes(plzSearch)).slice(0, 50);
+  }, [plzSearch]);
 
   const service = form.watch('service');
 
@@ -141,21 +156,53 @@ export function CompareWidget() {
           <div className="space-y-3.5">
             {/* PLZ */}
             <div className="relative">
-              <div className="absolute left-4 top-1/2 -translate-y-1/2 pointer-events-none">
-                <MapPin className="w-4 h-4 text-slate-400" />
-              </div>
-              <input
-                {...form.register('plz')}
-                type="text"
-                maxLength={5}
-                className={cn(
-                  "w-full h-14 pl-11 pr-4 rounded-2xl border-2 bg-slate-50 text-slate-900 text-base font-medium transition-all duration-200 outline-none placeholder:text-slate-400",
-                  plzErrors
-                    ? "border-red-300 bg-red-50 focus:border-red-400"
-                    : "border-transparent focus:border-brand-blue focus:bg-white focus:shadow-[0_0_0_4px_rgba(37,99,235,0.08)]"
-                )}
-                placeholder={t('plz_placeholder')}
-              />
+              <Popover open={plzOpen} onOpenChange={setPlzOpen}>
+                <PopoverTrigger asChild>
+                  <button
+                    type="button"
+                    role="combobox"
+                    aria-expanded={plzOpen}
+                    className={cn(
+                      "w-full h-14 pl-11 pr-4 rounded-2xl border-2 bg-slate-50 text-slate-900 text-left text-base font-medium transition-all duration-200 outline-none flex items-center",
+                      plzErrors
+                        ? "border-red-300 bg-red-50 focus:border-red-400"
+                        : "border-transparent focus:border-brand-blue focus:bg-white focus:shadow-[0_0_0_4px_rgba(37,99,235,0.08)]",
+                      !form.watch('plz') && "text-slate-400"
+                    )}
+                  >
+                    <div className="absolute left-4 top-1/2 -translate-y-1/2 pointer-events-none">
+                      <MapPin className="w-4 h-4 text-slate-400" />
+                    </div>
+                    {form.watch('plz') || t('plz_placeholder')}
+                  </button>
+                </PopoverTrigger>
+                <PopoverContent className="w-[var(--radix-popover-trigger-width)] p-0" align="start">
+                  <Command>
+                    <CommandInput 
+                      placeholder="PLZ suchen..." 
+                      value={plzSearch}
+                      onValueChange={setPlzSearch}
+                    />
+                    <CommandList>
+                      <CommandEmpty>Keine PLZ gefunden.</CommandEmpty>
+                      <CommandGroup>
+                        {filteredPlzList.map((plz) => (
+                          <CommandItem
+                            key={plz}
+                            value={plz}
+                            onSelect={(currentValue) => {
+                              form.setValue('plz', currentValue, { shouldValidate: true });
+                              setPlzOpen(false);
+                            }}
+                          >
+                            {plz}
+                          </CommandItem>
+                        ))}
+                      </CommandGroup>
+                    </CommandList>
+                  </Command>
+                </PopoverContent>
+              </Popover>
               {plzErrors && (
                 <p className="text-xs text-red-500 mt-1 ml-1">{plzErrors.message}</p>
               )}
